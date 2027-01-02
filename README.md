@@ -1,1 +1,1 @@
-<a href="https://lama-shawali.github.io/women-in-design/">Visit Website</a>
+<a href="https://lama-shawali.github.io/women-in-design/">Women In Design</a>
